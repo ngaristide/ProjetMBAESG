@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: gold_listings_analytics
+    description: "Indicateurs analytiques consolidés par logement (avis + performance)."
+    columns:
+      - name: listing_id
+        description: "Identifiant unique du logement"
+        tests:
+          - not_null
+          - unique
+      - name: price_usd
+        description: "Prix en USD"
+        tests:
+          - not_null
+      - name: total_reviews
+        description: "Nombre total d'avis reçus"
+        tests:
+          - not_null
+      - name: performance_score
+        description: "Score de performance global"
+        tests:
+          - not_null
+
+  - name: gold_hosts_analytics
+    description: "Indicateurs analytiques consolidés par hôte."
+    columns:
+      - name: host_id
+        description: "Identifiant unique de l'hôte"
+        tests:
+          - not_null
+          - unique
+      - name: nb_listings
+        description: "Nombre de logements de l'hôte"
+        tests:
+          - not_null
+
+  - name: gold_full_moon_impact
+    description: "Analyse de l'impact de la pleine lune sur les avis clients."
+    columns:
+      - name: is_near_full_moon
+        description: "Indicateur de période pleine lune"
+        tests:
+          - not_null
+      - name: avg_sentiment
+        description: "Score de sentiment moyen pour la période"
+        tests:
+          - not_null
+
+  - name: gold_reviews_analytics
+    description: "Indicateurs mensuels des avis avec contexte pleine lune."
+    columns:
+      - name: review_year
+        description: "Année de l'avis"
+        tests:
+          - not_null
+      - name: review_month
+        description: "Mois de l'avis"
+        tests:
+          - not_null

@@ -1,0 +1,12 @@
+[
+  {"id": 1, "listing_url": 1001, "name": "Charmant studio au cœur de Paris", "room_type": "Entire home/apt", "minimum_nights": 2, "host_id": 1, "price": "$85.00", "created_at": "2023-01-15T10:00:00", "updated_at": "2024-03-01T08:00:00"},
+  {"id": 2, "listing_url": 1002, "name": "Appartement moderne Bastille", "room_type": "Entire home/apt", "minimum_nights": 1, "host_id": 2, "price": "$120.00", "created_at": "2023-03-20T14:00:00", "updated_at": "2024-02-15T09:00:00"},
+  {"id": 3, "listing_url": 1003, "name": "Suite luxueuse Champs-Élysées", "room_type": "Entire home/apt", "minimum_nights": 3, "host_id": 3, "price": "$250.00", "created_at": "2022-11-10T09:00:00", "updated_at": "2024-01-20T10:00:00"},
+  {"id": 4, "listing_url": 1004, "name": "Chambre cosy Montmartre", "room_type": "Private room", "minimum_nights": 1, "host_id": 4, "price": "$55.00", "created_at": "2023-06-05T11:00:00", "updated_at": "2024-03-10T11:00:00"},
+  {"id": 5, "listing_url": 1005, "name": "Loft design République", "room_type": "Entire home/apt", "minimum_nights": 2, "host_id": 5, "price": "$145.00", "created_at": "2022-08-25T15:00:00", "updated_at": "2024-01-05T07:00:00"},
+  {"id": 6, "listing_url": 1006, "name": "Chambre partagée Centre-Ville", "room_type": "Shared room", "minimum_nights": 1, "host_id": 6, "price": "$30.00", "created_at": "2023-09-12T13:00:00", "updated_at": "2024-02-20T12:00:00"},
+  {"id": 7, "listing_url": 1007, "name": "Penthouse vue panoramique", "room_type": "Entire home/apt", "minimum_nights": 5, "host_id": 7, "price": "$380.00", "created_at": "2022-05-18T08:00:00", "updated_at": "2024-01-15T08:30:00"},
+  {"id": 8, "listing_url": 1008, "name": "Studio fonctionnel Opéra", "room_type": "Entire home/apt", "minimum_nights": 1, "host_id": 8, "price": "$75.00", "created_at": "2023-07-30T17:00:00", "updated_at": "2024-03-10T14:00:00"},
+  {"id": 9, "listing_url": 1009, "name": "Appartement familial Marais", "room_type": "Entire home/apt", "minimum_nights": 2, "host_id": 9, "price": "$175.00", "created_at": "2022-12-01T10:00:00", "updated_at": "2024-02-01T09:30:00"},
+  {"id": 10, "listing_url": 1010, "name": "Chambre privée Saint-Germain", "room_type": "Private room", "minimum_nights": 1, "host_id": 10, "price": "$65.00", "created_at": "2023-04-22T15:00:00", "updated_at": "2024-03-20T16:00:00"}
+]

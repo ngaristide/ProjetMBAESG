@@ -1,0 +1,21 @@
+listing_id,date,reviewer_name,comments,sentiment
+1,2024-01-15,Alice Morel,Séjour absolument fantastique ! L'appartement est magnifique et très propre.,positive
+1,2024-01-29,Bob Leclerc,Très bon séjour hôte très sympa et réactif. Je recommande.,positive
+2,2024-02-12,Clara Fontaine,Logement correct mais bruyant la nuit. Emplacement pratique.,neutral
+2,2024-02-24,David Garnier,Très déçu par l'état du logement. Pas conforme aux photos.,negative
+3,2024-01-08,Emma Chevalier,Magnifique appartement au cœur de Paris. Vue imprenable !,positive
+3,2024-01-21,Fabien Guerin,Séjour parfait tout était nickel. Hôte très accueillant.,positive
+4,2024-02-05,Grace Henry,Logement propre et bien situé. Quelques petits soucis de plomberie.,neutral
+4,2024-03-10,Hugo Roux,Superbe expérience je reviendrai sans hésiter !,positive
+5,2024-01-18,Iris Faure,Appartement charmant et calme. Parfait pour un week-end.,positive
+5,2024-02-27,Jules Masson,Hôte peu disponible et logement pas très propre.,negative
+6,2024-03-05,Kelly Andre,Excellent rapport qualité-prix. Très satisfaite.,positive
+7,2024-01-30,Louis Blanc,Beau logement mais difficile d'accès. Transport en commun loin.,neutral
+7,2024-02-14,Marie Costa,Incroyable séjour ! On a adoré chaque minute. Merci !,positive
+8,2024-03-15,Nicolas Denis,Correct pour le prix. Rien d'exceptionnel.,neutral
+9,2024-02-08,Olivia Girard,Superbe hôte très attentionnée. Appartement conforme aux photos.,positive
+9,2024-03-18,Paul Lefebvre,Séjour décevant. Problèmes de chauffage non résolus.,negative
+10,2024-01-25,Quentin Martinez,Très belle expérience. Hôte professionnel et logement parfait.,positive
+10,2024-02-29,Rose Perrin,Un peu bruyant mais globalement satisfaisant.,neutral
+1,2024-03-12,Sam Renard,Absolument parfait ! La meilleure location que j'aie faite.,positive
+2,2024-01-19,Tina Barbier,Séjour agréable hôte sympathique. Je recommande.,positive

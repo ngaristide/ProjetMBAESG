@@ -1,0 +1,79 @@
+version: 2
+
+models:
+  - name: bronze_listings
+    description: "Ingestion brute des logements Airbnb depuis le fichier JSON source."
+    columns:
+      - name: id
+        description: "Identifiant unique du logement"
+        tests:
+          - not_null
+          - unique
+      - name: host_id
+        description: "Identifiant de l'hôte"
+        tests:
+          - not_null
+      - name: name
+        description: "Nom du logement"
+        tests:
+          - not_null
+      - name: room_type
+        description: "Type de chambre"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Entire home/apt', 'Private room', 'Shared room', 'Hotel room']
+      - name: price
+        description: "Prix par nuit (format string avec symbole $)"
+        tests:
+          - not_null
+      - name: minimum_nights
+        description: "Nombre minimum de nuits requis"
+        tests:
+          - not_null
+
+  - name: bronze_hosts
+    description: "Ingestion brute des hôtes Airbnb depuis le fichier CSV source."
+    columns:
+      - name: id
+        description: "Identifiant unique de l'hôte"
+        tests:
+          - not_null
+          - unique
+      - name: name
+        description: "Nom de l'hôte"
+        tests:
+          - not_null
+      - name: host_is_superhost
+        description: "Indicateur superhost (0 ou 1)"
+        tests:
+          - not_null
+          - accepted_values:
+              values: [0, 1]
+
+  - name: bronze_reviews
+    description: "Ingestion brute des avis clients depuis le fichier CSV source."
+    columns:
+      - name: listing_id
+        description: "Identifiant du logement évalué"
+        tests:
+          - not_null
+      - name: review_date
+        description: "Date de l'avis"
+        tests:
+          - not_null
+      - name: sentiment
+        description: "Sentiment de l'avis"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['positive', 'negative', 'neutral']
+
+  - name: bronze_full_moon_dates
+    description: "Dates de pleine lune pour l'analyse d'impact."
+    columns:
+      - name: full_moon_date
+        description: "Date de pleine lune"
+        tests:
+          - not_null
+          - unique
